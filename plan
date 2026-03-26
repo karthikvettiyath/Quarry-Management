@@ -1,0 +1,37 @@
+# Project Name: QuarryLink
+## System Overview
+QuarryLink is a web-based "Smart Quarry Automation & Material Management System." It digitalizes the stone quarry process (collection, crushing, segregation, production of M-Sand, P-Sand) and integrates simulated IoT/AI monitoring.
+
+## Core Modules & User Roles
+
+### 1. Admin Module (The Command Center)
+**Goal:** Manage operations, resources, and data flow.
+**Key Features:**
+- **User Management:** Manage access for Operators and Transport Managers.
+- **IoT Dashboard:** Monitor live quarry operations (visualize conveyer belts, crushers).
+- **Remote Control:** UI toggles to "Start/Stop" machinery remotely.
+- **Production Tracking:** View daily reports of M-Sand, P-Sand, and aggregates.
+- **Stock Analysis:** Visual charts for stock levels and production efficiency.
+- **Dispatch:** Approve material dispatch and track client orders.
+
+### 2. Operator Module (On-Ground Automation)
+**Goal:** Handle machinery and process tracking.
+**Key Features:**
+- **Machine Monitoring:** View real-time status of Conveyors, Crushers, and Screens (Active/Idle/Error).
+- **Input Logging:** Form to input raw stone weight and initiate conversion.
+- **Output Recording:** Log produced quantities (M-Sand, P-Sand, Gravel).
+- **Maintenance:** Receive alerts for downtime prediction or equipment failure.
+- **Loading:** Update system when materials are loaded for transport.
+
+### 3. Transport/User Module (Logistics)
+**Goal:** Manage loading and delivery.
+**Key Features:**
+- **Material Request:** Interface to request specific types (M-Sand, P-Sand, etc.).
+- **Availability Check:** View current stock availability and expected dispatch time.
+- **Notifications:** Receive automated dispatch alerts.
+- **Tracking:** Real-time status of vehicle loading.
+- **Invoices:** Generate and download digital delivery receipts/invoices.
+
+## Domain Specific Terminology
+- **Materials:** Raw Stone, M-Sand (Manufactured Sand), P-Sand (Plastering Sand), Aggregates (Gravel).
+- **Machinery:** Conveyors, Crushers, Vibrating Screens.

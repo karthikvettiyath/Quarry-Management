@@ -1,0 +1,15 @@
+# Tech Stack Guidelines
+- **Framework:** React (Vite)
+- **Styling:** Tailwind CSS (Mobile-first, responsive)
+- **Icons:** Lucide-React
+- **Charts/Dashboard:** Recharts (for the Admin IoT dashboard and stock levels)
+- **State Management:** React Context API or Zustand (keep it simple)
+- **Routing:** React Router DOM
+
+# UI/UX "Vibe"
+- **Theme:** Industrial but clean. High contrast.
+- **Dashboard:** Dark mode capability for the Admin dashboard (easier to read in low light).
+- **Components:**
+  - "Stat Cards" for live machine status (Green = Running, Red = Stopped).
+  - Large, touch-friendly buttons for the Operator module (since they might be on tablets/phones on-site).
+  - Data Tables for Admin reports.
